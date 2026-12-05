@@ -22,14 +22,14 @@ export function Home() {
       {/* HERO */}
       <section className="relative flex min-h-[92vh] items-center justify-center overflow-hidden bg-ink">
         <img
-          src="/img/dish-parrilla.webp"
+          src="/img/parrilla-mercosur.webp"
           alt="Parrilla en Restaurante Mercosur"
           className="absolute inset-0 h-full w-full object-cover opacity-55"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/45 to-ink/85" />
         <div className="relative z-10 mx-auto max-w-3xl px-5 py-28 text-center">
           <p className="mb-5 inline-block rounded-full border border-gold/50 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.25em] text-gold">
-            34 años de gastronomía coloniense
+            35 años de gastronomía coloniense
           </p>
           <h1 className="font-display text-5xl font-semibold leading-[1.05] text-cream sm:text-6xl md:text-7xl">
             La mejor esquina
@@ -189,9 +189,9 @@ export function Home() {
               className="absolute -left-6 -top-10 select-none font-display text-[8rem] font-semibold leading-none text-cream/60 sm:-left-10 sm:text-[11rem]"
               aria-hidden
             >
-              34
+              35
             </span>
-            <p className="relative font-display text-[7rem] font-semibold leading-none text-gold sm:text-[9rem]">34</p>
+            <p className="relative font-display text-[7rem] font-semibold leading-none text-gold sm:text-[9rem]">35</p>
             <p className="relative text-sm font-semibold uppercase tracking-[0.3em] text-cream/80">años de historia</p>
           </div>
           <div>
@@ -199,7 +199,7 @@ export function Home() {
               La cocina con más historia de la ciudad
             </h2>
             <p className="mt-6 leading-relaxed text-cream/80">
-              Desde hace 34 años, en la mejor esquina de Colonia del Sacramento, Mercosur ha unido
+              Desde hace 35 años, en la mejor esquina de Colonia del Sacramento, Mercosur ha unido
               tradición y calidad en cada plato. Testigo de risas y celebraciones, hemos sido el
               encuentro de generaciones. Bienvenidos a Mercosur, un capítulo vivo en la historia y
               el corazón de Colonia.
@@ -211,7 +211,7 @@ export function Home() {
       {/* MERCOSUR VIAJA */}
       <section id="mercosur-viaja" className="mx-auto grid max-w-6xl scroll-mt-24 items-center gap-12 px-5 py-24 md:grid-cols-2">
         <img
-          src="/img/dish-parrilla.webp"
+          src="/img/platos-mercosur.webp"
           alt="Mercosur Viaja — takeaway con 40% de descuento para llevar"
           className="aspect-[4/3] w-full rounded-2xl object-cover"
           loading="lazy"
@@ -271,6 +271,14 @@ export function Home() {
               <p className="text-xs text-ink/60">Pedidos y consultas</p>
             </a>
           </div>
+          <div className="mx-auto mt-10 max-w-4xl overflow-hidden rounded-3xl shadow-lg">
+            <img
+              src="/img/esquina-mercosur.webp"
+              alt="Esquina de Restaurante Mercosur en Gral. Flores 252, Colonia del Sacramento"
+              className="aspect-[16/10] w-full object-cover"
+              loading="lazy"
+            />
+          </div>
         </div>
       </section>
 
@@ -286,7 +294,7 @@ export function Home() {
               somos el punto de encuentro ideal para quienes se preguntan{' '}
               <em>dónde comer en Colonia del Sacramento</em>. Desde 1991 servimos{' '}
               <strong>comida típica uruguaya</strong> con la calidez de un restaurante de familia
-              y la experiencia de 34 años.
+              y la experiencia de 35 años.
             </p>
             <p>
               Nuestra propuesta une lo mejor de la <strong>parrilla uruguaya</strong>, pizzas
